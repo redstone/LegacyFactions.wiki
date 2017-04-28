@@ -1,4 +1,4 @@
-# Help
+# Commands
 
 ```
 /f admin,setadmin,leader,setleader** <player name> Hand over your admin rights
