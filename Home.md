@@ -1,5 +1,3 @@
 Welcome to the LegacyFactions wiki!
 
-* [[Commands]]
-* [[Permissions]]
-* [[Configuration]]
+Use the sidebar on the right to navigate. 
