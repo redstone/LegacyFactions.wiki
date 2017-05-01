@@ -10,3 +10,7 @@
 ---
 
 [Integrations](https://github.com/redstone/LegacyFactions/wiki/Integrations)
+
+---
+
+[API](https://github.com/redstone/LegacyFactions/wiki/API)
