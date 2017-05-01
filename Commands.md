@@ -1,4 +1,4 @@
-# Commands
+You can find commands in-game at any time with `/f help`
 
 ```
 /f admin,setadmin,leader,setleader** <player name> Hand over your admin rights
