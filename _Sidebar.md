@@ -1,4 +1,4 @@
-# Wiki
+# Wiki Contents
 [Wiki Home](https://github.com/redstone/LegacyFactions/wiki)
 
 ---
