@@ -1,4 +1,4 @@
-# Permissions
+Permissions can be found in the plugin.yml file.
 
 ```
 permissions:
