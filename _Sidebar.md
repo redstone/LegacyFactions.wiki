@@ -1,10 +1,12 @@
-* [Wiki Home](https://github.com/redstone/LegacyFactions/wiki)
+# Wiki
+[Wiki Home](https://github.com/redstone/LegacyFactions/wiki)
 
 ---
 
-* [Commands](https://github.com/redstone/LegacyFactions/wiki/Commands)
-* [Permissions](https://github.com/redstone/LegacyFactions/wiki/Permissions)
+[Commands](https://github.com/redstone/LegacyFactions/wiki/Commands)
+
+[Permissions](https://github.com/redstone/LegacyFactions/wiki/Permissions)
 
 ---
 
-* [Integrations](https://github.com/redstone/LegacyFactions/wiki/Integrations)
+[Integrations](https://github.com/redstone/LegacyFactions/wiki/Integrations)
