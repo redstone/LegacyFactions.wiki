@@ -1,5 +1,7 @@
 The LegacyFactions API is always undergoing improvements. Hopefully this documentation will help you understand how it works! 
 
+These docs are still "under construction" but is done on a best effort basis. If you need help feel free to open an issue ticket asking for help.
+
 ## Detecting LegacyFactions
 Unlike other forks, the name and package has been changed. So you can detect LegacyFactions like so:
 
