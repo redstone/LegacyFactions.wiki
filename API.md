@@ -13,11 +13,11 @@ if (Bukkit.getPluginManager().isPluginEnabled("LegacyFactions")) {
 Make sure you depend or softdepend on LegacyFactions.
 
 ## Entity Classes
-* Factions
-* FPlayers
-* Board
+* [Factions](https://github.com/redstone/LegacyFactions/wiki/API:-Factions)
+* FPlayers (coming soon)
+* Board (coming soon)
 
-## Events
+## Events (coming soon)
 * EventFactionsChange
 * EventFactionsCreate
 * EventFactionsDisband
