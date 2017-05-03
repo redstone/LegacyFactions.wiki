@@ -5,7 +5,7 @@ Unlike other forks, the name and package has been changed. So you can detect Leg
 
 ```java
 if (Bukkit.getPluginManager().isPluginEnabled("LegacyFactions")) {
-    // Woo! The plugin class is also net.redstoneore.legacyfactions.LegacyFactions
+    // Woo! The plugin class is also net.redstoneore.legacyfactions.Factions
     // There is a singleton you can grab with Factions.get()
 }
 ```
