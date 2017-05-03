@@ -1,6 +1,6 @@
 You can work with Factions extremely easily with the LegacyFactions API.
 
-# Getting all Factions
+# Getting Factions
 Use the Factions Collection class (FactionColl) to get a list of all Factions:
 
 ```java
@@ -24,6 +24,17 @@ FactionColl.all(faction -> {
     faction.msg("Woo!");
 });
 ```
+
+You can also get a Faction by FPlayer, Player, Faction Id, or name all from the one `.get()` method:
+
+```java
+Faction faction = FactionColl.get(player);
+Faction faction = FactionColl.get("-1");
+Faction faction = FactionColl.get("name");
+...
+```
+
+The `.get()` method will work it out for you. Easy, right?
 
 ## Warps
 Should you want to work with warps you can grab the warps class for the faction like so:
