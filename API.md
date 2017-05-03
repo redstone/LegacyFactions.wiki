@@ -16,10 +16,10 @@ Make sure you depend or softdepend on LegacyFactions.
 
 ## Entity Classes
 * [Factions](https://github.com/redstone/LegacyFactions/wiki/API:-Factions)
-* FPlayers (coming soon)
-* Board (coming soon)
+* FPlayers (docs coming soon)
+* Board (docs coming soon)
 
-## Events (coming soon)
+## Events (docs coming soon)
 * EventFactionsChange
 * EventFactionsCreate
 * EventFactionsDisband
