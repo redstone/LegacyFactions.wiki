@@ -14,3 +14,5 @@
 ---
 
 [API](https://github.com/redstone/LegacyFactions/wiki/API)
+
+[API: Factions](https://github.com/redstone/LegacyFactions/wiki/API:-Factions)
