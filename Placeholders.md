@@ -44,3 +44,16 @@ The deaths recorded by LegacyFactions that the player has.
 
 **factions_player_deaths**<br>
 The deaths recorded by LegacyFactions that the player has.
+
+## Global Counts
+**factions_count_factions**<br>
+Count of all factions on the server.
+
+**factions_count_fplayers**<br>
+Count of all fplayers on the server.
+
+**factions_count_claims**<br>
+Global count of claims on the server.
+
+
+
