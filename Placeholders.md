@@ -1,0 +1,46 @@
+As of LegacyFactions v1.1.1 all placeholders are handle through our own system. This means all placeholders are the same across every placeholder plugin.
+
+The following plugins are currently supported:
+* [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)
+* [MVdWPlaceholderAPI](https://www.spigotmc.org/resources/mvdwplaceholderapi.11182/)
+
+# Current Placeholders
+
+## Faction Specific 
+
+**factions_faction_id**<br>
+The id of the faction the player is in.
+
+**factions_faction_name**<br>
+The name of the faction the player is in.
+
+**factions_faction_description**<br>
+The description of the faction the player is in.
+
+**factions_faction_admin**<br>
+The admin of the faction the player is in.
+
+**factions_faction_power**<br>
+The power of the faction the player is in.
+
+**factions_faction_powermax**<br>
+The max power of the faction the player is in.
+
+**factions_faction_powerboost**<br>
+The powerboost of the faction the player is in.
+
+**factions_faction_claims**<br>
+The amount of claims the  faction the player is in has.
+
+## Player Specific
+**factions_player_role**<br>
+The role of the player.
+
+**factions_player_kills**<br>
+The kills recorded by LegacyFactions that the player has.
+
+**factions_player_deaths**<br>
+The deaths recorded by LegacyFactions that the player has.
+
+**factions_player_deaths**<br>
+The deaths recorded by LegacyFactions that the player has.
