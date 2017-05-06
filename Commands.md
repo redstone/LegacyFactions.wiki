@@ -1,7 +1,7 @@
 You can find commands in-game at any time with `/f help`
 
 ```
-/f admin,setadmin,leader,setleader** <player name> Hand over your admin rights
+/f admin,setadmin,leader,setleader <player name> Hand over your admin rights
 /f autoclaim [faction=your] Auto-claim land as you walk around
 /f noboom,explosions,toggleexplosions [on/off=flip] Toggle explosions (peaceful factions only)
 /f bypass [on/off=flip] Enable admin bypass mode
