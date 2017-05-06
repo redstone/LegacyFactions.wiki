@@ -7,6 +7,8 @@
 
 [Permissions](https://github.com/redstone/LegacyFactions/wiki/Permissions)
 
+[Placeholders](https://github.com/redstone/LegacyFactions/wiki/Placeholders)
+
 ---
 
 [Integrations](https://github.com/redstone/LegacyFactions/wiki/Integrations)
