@@ -45,6 +45,22 @@ The deaths recorded by LegacyFactions that the player has.
 **factions_player_deaths**<br>
 The deaths recorded by LegacyFactions that the player has.
 
+**factions_player_title**<br>
+Get the players title.
+
+## Location Specific
+**factions_location_relation**<br>
+Get the relation of the faction at the current players location.
+
+**factions_location_faction_name**<br>
+Get the name of the faction at the current players location.
+
+**factions_location_faction_description**<br>
+Get the description of the faction at the current players location.
+
+**factions_location_faction_founded**<br>
+Get the founded date of the faction at the current players location.
+
 ## Global Counts
 **factions_count_factions**<br>
 Count of all factions on the server.
