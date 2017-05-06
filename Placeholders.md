@@ -30,7 +30,10 @@ The max power of the faction the player is in.
 The powerboost of the faction the player is in.
 
 **factions_faction_claims**<br>
-The amount of claims the  faction the player is in has.
+The amount of claims the faction the player is in has.
+
+**factions_faction_founded**<br>
+The founded date of the faction the player is in.
 
 ## Player Specific
 **factions_player_role**<br>
