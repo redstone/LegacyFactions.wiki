@@ -1,4 +1,4 @@
-As of LegacyFactions v1.1.1 all placeholders are handle through our own system. This means all placeholders are the same across every placeholder plugin.
+As of LegacyFactions v1.2.0 all placeholders are handle through our own system. This means all placeholders are the same across every placeholder plugin.
 
 The following plugins are currently supported:
 * [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)
