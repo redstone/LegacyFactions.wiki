@@ -4,6 +4,8 @@ The following plugins are currently supported:
 * [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)
 * [MVdWPlaceholderAPI](https://www.spigotmc.org/resources/mvdwplaceholderapi.11182/)
 * [HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays)
+* [ChatEx](https://dev.bukkit.org/projects/chatex)
+* [HeroChat](https://www.spigotmc.org/resources/herochat.19264/)
 
 # Current Placeholders
 
