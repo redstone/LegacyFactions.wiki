@@ -9,6 +9,8 @@
 
 [Placeholders](https://github.com/redstone/LegacyFactions/wiki/Placeholders)
 
+[Scoreboard](https://github.com/redstone/LegacyFactions/wiki/Scoreboard)
+
 ---
 
 [Integrations](https://github.com/redstone/LegacyFactions/wiki/Integrations)
