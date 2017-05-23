@@ -7,6 +7,7 @@ The following plugins are currently supported:
 * [HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays) (only non-player specific placeholders)
 * [ChatEx](https://dev.bukkit.org/projects/chatex)
 * [HeroChat](https://www.spigotmc.org/resources/herochat.19264/)
+* [Legendchat](https://www.spigotmc.org/resources/legendchat.6268/)
 
 # Current Placeholders
 
