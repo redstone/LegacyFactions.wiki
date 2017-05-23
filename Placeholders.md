@@ -2,6 +2,7 @@ As of LegacyFactions v1.2.0 all placeholders are handle through our own system. 
 
 The following plugins are currently supported:
 * [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)
+* [VentureChat](https://www.spigotmc.org/resources/venturechat.771/) (via PlaceholderAPI)
 * [MVdWPlaceholderAPI](https://www.spigotmc.org/resources/mvdwplaceholderapi.11182/)
 * [HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays) (only non-player specific placeholders)
 * [ChatEx](https://dev.bukkit.org/projects/chatex)
