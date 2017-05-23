@@ -9,4 +9,4 @@ You can customise the format in the config.
 
 ## Conflicts
 
-If you're using [FeatherBoard](https://www.spigotmc.org/resources/featherboard.2691/) or an alternative scoreboard plugin, you can not use the faction scoreboard. You can however [use placeholders](https://github.com/redstone/LegacyFactions/wiki/Placeholders).
+If you're using [FeatherBoard](https://www.spigotmc.org/resources/featherboard.2691/) or an alternative scoreboard plugin, you can not use the faction scoreboard. You can however [use placeholders](https://github.com/redstone/LegacyFactions/wiki/Placeholders) in their plugin.
