@@ -1,7 +1,7 @@
 The scoreboard is a feature in LegacyFactions that allows you to view information related to Factions in the minecraft scoreboard. 
 
 There are 3 major configuration options for scoreboards, you can find these is conf.json:
-* **scoreboardInfoEnabled**: show scorebard info (this is info about the faction)
+* **scoreboardInfoEnabled**: show scoreboard info (this is info about the faction)
 * **scoreboardDefaultEnabled**: show scoreboard by default (this is info about the player)
 * **scoreboardFactionlessEnabled**: show scoreboard for factionless (no faction) players
 
