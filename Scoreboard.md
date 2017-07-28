@@ -14,23 +14,39 @@ These variables require relation to at least a player
 
 | Tag                | Description                       | Example Value |
 | ------------------ |:---------------------------------:| -------------:|
-| {player-group}     | Permission group the player is in | admin         |
-| {player-lastSeen}  | When the player was last seen     | d/h/m/s       |
-| {player-balance}   | Get the players bank balance      | $10.00        |
-| {player-power}     | Get the players power             | 11            |
-| {player-maxpower}  | Get the players max power         | 20            |
-| {player-kills}     | Get the players kills             | 9001          |
-| {player-kills}     | Get the players deaths            | 2             |
+| {name}             | player name                       | MarkehMe       |
+| {player-group}     | permission group the player is in | admin         |
+| {player-lastSeen}  | when the player was last seen     | d/h/m/s       |
+| {player-balance}   | get the players bank balance      | $10.00        |
+| {player-power}     | get the players power             | 11            |
+| {player-maxpower}  | get the players max power         | 20            |
+| {player-kills}     | get the players kills             | 9001          |
+| {player-kills}     | get the players deaths            | 2             |
 
 ### Faction Variables
 These variables require relation to at least a player 
 
 | Tag                | Description                       | Example Value |
 | ------------------ |:---------------------------------:| -------------:|
-| {home_x}           | Home X location                   | -1001         |
-| {home_y}           | Home Y location                   | -1001         |
-| {home_z}           | Home Z location                   | -1001         |
-| {chunks}           | Chunks the faction has            | 50            |
+| {faction}          | faction name (or GENERIC_FACTIONLESS from lang file)      | RedStoneWarriors         |
+| {description}      | faction description               | We da best!        |
+| {world}            | home world                        | world_the_end  |
+| {home_x}           | home X location                   | -1001         |
+| {home_y}           | home Y location                   | -1001         |
+| {home_z}           | home Z location                   | -1001         |
+| {chunks}           | chunks the faction has            | 50            |
+| {warps}            | count of warps                    | 3             |
+| {header}           | faction name put into a title     |               |
+| {power}            | faction power                     | 30            |
+| {maxPower}         | faction max power                 | 120           |
+| {power-boost}      | power boost of the faction        | 10            |
+| {leader}           | leader of the faction             | Lula          |
+| {joining}          | true/false if you are joining     | false         |
+| {raidable}         | true/false if they are raidable   | false         |
+| {peaceful}         | true/false if they are peaceful   | false         |
+| permanent          | truce/false if they are permanent. docs state 'no braces needed' but this may change   | false         |
+| {land-value}       | economy value of land             | 250.00        |
+| {create-date}       | date the faction was created     | 3/31/15 07:49AM    |
 
 _there are more to be listed here_
 
