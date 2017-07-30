@@ -44,6 +44,9 @@ The founded date of the faction the player is in.
 **factions_player_role**<br>
 The role of the player.
 
+**factions_player_role_prefix**<br>
+The players role as a prefix. 
+
 **factions_player_kills**<br>
 The kills recorded by LegacyFactions that the player has.
 
