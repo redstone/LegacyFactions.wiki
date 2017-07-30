@@ -91,4 +91,7 @@ These placeholders are only available in the LegacyFactions faction chat.
 **fc_relation**<br>
 The relation to the faction.
 
+**fc_message**<br>
+The message being sent. 
+
 
