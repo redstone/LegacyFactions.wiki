@@ -85,5 +85,10 @@ Count of all fplayers on the server.
 **factions_count_claims**<br>
 Global count of claims on the server.
 
+## Faction Chat Specific 
+These placeholders are only available in the LegacyFactions faction chat. 
+
+**fc_relation**<br>
+The relation to the faction.
 
 
