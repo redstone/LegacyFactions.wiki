@@ -88,10 +88,20 @@ Global count of claims on the server.
 ## Faction Chat Specific 
 These placeholders are only available in the LegacyFactions faction chat. 
 
+**fc_faction_tag**<br>
+The faction tag of the player sending the message.
+
+**fc_role**<br>
+The role of the player. 
+
+**fc_role_prefix**<br>
+The role of the player. 
+
 **fc_relation**<br>
-The relation to the faction.
+The relation of the faction to the sender.  
+
+**fc_player_relation**<br>
+The relation of the player to the sender. 
 
 **fc_message**<br>
 The message being sent. 
-
-
