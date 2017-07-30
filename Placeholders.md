@@ -41,6 +41,9 @@ The amount of claims the faction the player is in has.
 The founded date of the faction the player is in.
 
 ## Player Specific
+**factions_player_name**<br>
+The name of the player.
+
 **factions_player_role**<br>
 The role of the player.
 
