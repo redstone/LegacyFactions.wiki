@@ -75,6 +75,15 @@ Get the description of the faction at the current players location.
 **factions_location_faction_founded**<br>
 Get the founded date of the faction at the current players location.
 
+## Relation
+Relational placeholders are only supported in Placeholder API 2.8.
+
+**rel_factions_relation**<br>
+The relationship to the player (returns nice name).
+
+**rel_factions_relation_colour**<br>
+The colour relation of the above.
+
 ## Global Counts
 **factions_count_factions**<br>
 Count of all factions on the server.
