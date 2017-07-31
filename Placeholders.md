@@ -81,8 +81,23 @@ Relational placeholders are only supported in Placeholder API 2.8.
 **rel_factions_relation**<br>
 The relationship to the player (returns nice name).
 
-**rel_factions_relation_colour**<br>
+**rel_factions_relation_colour** ('color' works too)<br>
 The colour relation of the above.
+
+**is_enemy**<br>
+Returns "true" if the relationship is enemy.
+
+**is_ally**<br>
+Returns "true" if the relationship is ally.
+
+**is_truce**<br>
+Returns "true" if the relationship is truce.
+
+**is_neutral**<br>
+Returns "true" if the relationship is neutral.
+
+**is_member**<br>
+Returns "true" if the relationship is member.
 
 ## Global Counts
 **factions_count_factions**<br>
