@@ -66,6 +66,9 @@ Get the players title.
 **factions_location_relation**<br>
 Get the relation of the faction at the current players location.
 
+**location_relation_colour**<br>
+Get the colour relation of the faction at the current players location.
+
 **factions_location_faction_name**<br>
 Get the name of the faction at the current players location.
 
