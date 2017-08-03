@@ -11,6 +11,8 @@
 
 [Scoreboard](https://github.com/redstone/LegacyFactions/wiki/Scoreboard)
 
+[Expansions](https://github.com/redstone/LegacyFactions/wiki/Expansions)
+
 ---
 
 [Integrations](https://github.com/redstone/LegacyFactions/wiki/Integrations)
