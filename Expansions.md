@@ -1,6 +1,6 @@
 Expansions are a simple interface for adding features to LegacyFactions.
 
-# In-built Expansions
+# Built-in Expansions
 There are several built in expansions that are available! These are always available and simply require toggling on.
 
 | Expansion | Since | Description | 
