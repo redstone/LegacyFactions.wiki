@@ -5,5 +5,5 @@ There are several built in expansions that are available! These are always avail
 
 | Expansion | Since | Description | 
 | --- | --- | --- |
-| [FactionsFly](https://github.com/redstone/LegacyFactions/wiki/Expansion:-FactiosnFly) | v1.4.2 | Allow using the `/fly` command in territories.|
+| [FactionsFly](https://github.com/redstone/LegacyFactions/wiki/Expansion:-FactionsFly) | v1.4.2 | Allow using the `/fly` command in territories.|
 
