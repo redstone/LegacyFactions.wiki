@@ -1,8 +1,7 @@
 
 | FactionsFly | 
 | :---: | 
-| This expansion allows players to use the `/fly` command in areas where they have permission.
-<br><br><b>Since:</b> v1.4.2<br><b>Permissions:</b> 5<br><b>Config Options:</b> 6  | 
+| This expansion allows players to use the `/fly` command in areas where they have permission.<br><b>Since:</b> v1.4.2<br><b>Permissions:</b> 5<br><b>Config Options:</b> 6  | 
 
 
 # Permissions
