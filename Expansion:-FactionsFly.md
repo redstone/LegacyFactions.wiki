@@ -1,5 +1,10 @@
 This expansion allows players to use the `/fly` command in areas where they have permission.
 
+| Expansion | 
+| :---: | 
+| <b>Since:</b> v1.4.2<br><b>Permissions:</b> 5<br><b>Config Options:</b> 6  | 
+
+
 # Permissions
 - **factions.fly.ally** (default: false) allow flying in land where they are in an alliance to
 - **factions.fly.enemy** (default: false) allow flying in land where they are an enemy to
