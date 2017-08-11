@@ -20,7 +20,7 @@ for (FPlayer fplayer : FPlayerColl.all()) {
 
 You can see all the methods for the FPlayer class [right here on GitHub](https://github.com/redstone/LegacyFactions/blob/master/src/main/java/net/redstoneore/legacyfactions/entity/FPlayer.java).
 
-Want to take advantage of lambdas? The FactionColl in LegacyFactions provides this to you:
+Want to take advantage of lambdas? The FPlayerColl in LegacyFactions provides this to you:
 
 ```java
 FPlayerColl.all(fplayer -> {
