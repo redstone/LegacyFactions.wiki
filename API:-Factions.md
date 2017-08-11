@@ -21,7 +21,7 @@ Want to take advantage of lambdas? The FactionColl in LegacyFactions provides th
 
 ```java
 FactionColl.all(faction -> {
-    faction.msg("Woo!");
+    faction.sendMessage("Woo!");
 });
 ```
 
@@ -51,7 +51,7 @@ FactionWarp someWarp = faction.warps().get("cave_warp");
 Location location = someWarp.getLocation();
 
 if (someWarp.hasPassword()) {
-    msg("this warp has a password: " + someWarp.getPassword()); // in practice, we probably wouldn't do this!
+    sendMessage("this warp has a password: " + someWarp.getPassword()); // in practice, we probably wouldn't do this!
 }
 
 someWarp.delete();
