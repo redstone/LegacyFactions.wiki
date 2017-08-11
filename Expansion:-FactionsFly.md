@@ -10,6 +10,9 @@
 - **factions.fly.member** (default: false) allow flying in land where they are a member
 - **factions.fly.neutral** (default: false) allow flying in land where they are neutral to
 - **factions.fly.truce** (default: false) allow flying in land where they are in a truce to 
+- **factions.fly.wilderness** (default: false) allow flying in the wilderness
+- **factions.fly.safezone** (default: false) allow flying in safzone
+- **factions.fly.warzone** (default: false) allow flying in warzone
 
 # Configuration
 - `factionsFlyExpansionEnabled` (default: false) enable FactionsFly
