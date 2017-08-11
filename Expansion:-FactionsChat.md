@@ -73,3 +73,6 @@ The default chat tag format.
 The default chat tag format for factionless players.
 
 # Chat Formatting 
+There is one placeholder exclusive to FactionsChat `{fc_message}` which has the message the player is sending.
+
+You can use all the [regular placeholders](https://github.com/redstone/LegacyFactions/wiki/Placeholders) as specified.
