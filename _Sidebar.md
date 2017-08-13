@@ -1,6 +1,9 @@
 # Wiki Contents
 [Wiki Home](https://github.com/redstone/LegacyFactions/wiki)
 
+[Whats the difference?](https://github.com/redstone/LegacyFactions/wiki/Whats-the-difference%3F)
+
+
 ---
 
 [Commands](https://github.com/redstone/LegacyFactions/wiki/Commands)
