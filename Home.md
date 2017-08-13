@@ -12,7 +12,7 @@ Use the sidebar on the right to navigate.
 <p>Please <a href="https://github.com/redstone/LegacyFactions/issues/new">open a GitHub Issue</a>.</p>
 
 ### 🆘 Need help? 
-<p><a href="https://discord.gg/p3VjnUd">Jump on our discord channel</a> - we'll do our best to help 😄 </p>
+<p><a target="_blank" href="https://discord.gg/p3VjnUd">Jump on our discord channel</a> - we'll do our best to help 😄 </p>
 
 ### ⭐️ Like LegacyFactions?
-<p>If you like LegacyFactions please <a href="https://www.spigotmc.org/resources/legacyfactions.40122/reviews">leave a review</a> and let others know! </p>
+<p>If you like LegacyFactions please <a target="_blank" href="https://www.spigotmc.org/resources/legacyfactions.40122/reviews">leave a review</a> and let others know! </p>
