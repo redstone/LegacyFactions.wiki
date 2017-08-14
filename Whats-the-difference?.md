@@ -1,4 +1,4 @@
-Many people ask the question of what the difference between Factions 1.6, FactionsUUID 1.6, and LegacyFactions is! 
+Many people ask the question; _what is difference between Factions 1.6, FactionsUUID 1.6, and LegacyFactions_! This table should give you a good overview of the differences - and why you would want to use LegacyFactions. 
 
 # A quick note
 LegacyFactions is a rebuild of the internal code while keeping the same 1.6 experience, with some additional features.
