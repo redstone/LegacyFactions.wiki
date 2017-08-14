@@ -10,7 +10,7 @@ LegacyFactions is a rebuild of the internal code while keeping the same 1.6 expe
 |**Maintenance** |Highly Maintained|Barely Maintained| Deprecated. Maintaining Factions 2.0|
 |**Support** |[Discord](https://discord.gg/p3VjnUd)<br>[GitHub Issues](https://github.com/redstone/LegacyFactions/issues)<br>[Wiki](https://github.com/redstone/LegacyFactions/wiki)|No Support (most issues/PR ignored?)| No Support for 1.6, only 2.0+|
 |**API** |[Enhanced Developer API](https://github.com/redstone/LegacyFactions/wiki/API)|Similar to Factions 1.6, commands restricted to the Lang enum| Basic API |
-|**Commands**|Added Commands:<br>/f warp<br>/f stuck<br>/f debug<br>/fly _(FactionsFly)_|Added Commands:<br>/f warp<br>/f stuck<br><br><br> | Regular 1.6 Commands<br><br><br><br> |
+|**Commands**|Added Commands:<br>/f warp<br>/f stuck<br>/f claimline<br>/f debug<br>/fly _(FactionsFly)_|Added Commands:<br>/f warp<br>/f claimline<br>/f stuck<br><br><br> | Regular 1.6 Commands<br><br><br><br> |
 |**Compiling**|Using gradle<br>`gradle build`|Using maven. Requires login to ci.drtshock.net.<br>`mvn package `|Manual Java Build|
 |**Help Menu**|JSON Button Menu, Custom Help Menu, or default menu|Custom Help Menu or default menu|Default menu|
 |**Major Features and Expansions**|[FactionsFly](https://github.com/redstone/LegacyFactions/wiki/Expansion:-FactionsFly)<br>[FactionsChat](https://github.com/redstone/LegacyFactions/wiki/Expansion:-FactionsChat)|Broken Factions Chat<br>|Broken Factions Chat<br>|
