@@ -1,7 +1,7 @@
 
 | Expansion Info | 
 | :---: | 
-| This expansion allows players to use the `/fly` command in areas where they have permission.<br><b><br></b><b>Since:</b> v1.4.2<br><b>Permissions:</b> 5<br><b>Config Options:</b> 6  | 
+| This expansion allows players to use the `/fly` command in areas where they have permission.<br><b><br></b><b>Since:</b> v1.4.2  | 
 
 
 # Permissions
@@ -15,9 +15,9 @@
 - **factions.fly.warzone** (default: false) allow flying in warzone
 
 # Configuration
-- `factionsFlyExpansionEnabled` (default: false) enable FactionsFly
-- `factionsFlyNoEnderpearl` (default: true) if enabled, it disallows enderpearl teleportation while flying
-- `factionsFlyNoChorusFruit` (default: true) if enabled, it disallows chorus fruit teleportation while flying
-- `factionsFlyMaxY` (default: -1) if at a number larger than 0, this will lock the max Y (height) at this amount
-- `factionsFlyNoFirstFallDamage` (default: true) if enabled players will not get fall damage when they disable factions fly 
-- `factionsFlyTeleportToFloorOnDisable` (default: false) if enabled players will simply teleport to the ground immediately when fly is disabled (disabled by default as this can be exploited in some situations) 
+- `enabled` (default: false) enable FactionsFly
+- `disableEnderpearlWhileFlying` (default: true) if enabled, it disallows enderpearl teleportation while flying
+- `disableChorusFruitWhileFlying` (default: true) if enabled, it disallows chorus fruit teleportation while flying
+- `maxY` (default: -1) if at a number larger than 0, this will lock the max Y (height) at this amount
+- `onDisableNoFallDamage` (default: true) if enabled players will not get fall damage when they disable factions fly 
+- `onDisableTeleportToFloor` (default: false) if enabled players will simply teleport to the ground immediately when fly is disabled (disabled by default as this can be exploited in some situations) 
