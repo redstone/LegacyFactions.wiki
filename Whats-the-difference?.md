@@ -13,5 +13,6 @@ LegacyFactions is a rebuild of the internal code while keeping the same 1.6 expe
 |**Commands**|Added Commands:<br>/f warp<br>/f stuck<br>/f claimline<br>/f debug<br>/fly _(FactionsFly)_|Added Commands:<br>/f warp<br>/f claimline<br>/f stuck<br><br><br> | Regular 1.6 Commands<br><br><br><br> |
 |**Compiling**|Using gradle<br>`gradle build`|Using maven. Requires login to ci.drtshock.net.<br>`mvn package `|Manual Java Build|
 |**Help Menu**|JSON Button Menu, Custom Help Menu, or default menu|Custom Help Menu or default menu|Default menu|
+|**Territory Titles**|Yes|No|No, only in Factions 2|
 |**Major Features and Expansions**|[FactionsFly](https://github.com/redstone/LegacyFactions/wiki/Expansion:-FactionsFly)<br>[FactionsChat](https://github.com/redstone/LegacyFactions/wiki/Expansion:-FactionsChat)|Broken Factions Chat<br>|Broken Factions Chat<br>|
 |**Cost**|$0|$15|$0|
