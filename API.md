@@ -30,3 +30,27 @@ Make sure you depend or softdepend on LegacyFactions.
 * EventFactionsRelationChange
 * EventFactionsWarpCreate
 * EventFactionsWarpDelete
+
+
+## Good practices
+When developing there are a few things you should try to do to avoid breaking LegacyFactions or interrupting other plugins. 
+
+### Read the docs! 
+The docs are here so we don't have to answer the same questions repeatedly. 
+
+### Ensure LegacyFactions is enabled before you hook into it!
+Using the above example, you should ensure LegacyFactions is enabled before you hook into it:
+```java
+if (Bukkit.getPluginManager().isPluginEnabled("LegacyFactions")) {
+    LegacyFactionsFeatures.get().enable();
+}
+```
+
+### Don't store collections! Always use the methods available. 
+You really shouldn't be storing or modify the results of `FactionColl.all()` - if you need to fetch a Faction later use `FactionColl.get(faction name/id)`
+
+### Don't use deprecated methods!
+Deprecated methods will be removed from LegacyFactions at some point (and we are keen to remove them as soon as we can!) so please use new methods. The information is in the JavaDoc. 
+
+### Store faction IDs not names
+Faction names can change. Faction IDs can not! So if you need to remember a faction for later, use the faction id.
