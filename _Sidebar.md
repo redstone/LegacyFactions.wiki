@@ -6,6 +6,8 @@
 
 ---
 
+[Configuration](https://github.com/redstone/LegacyFactions/wiki/Configuration)
+
 [Commands](https://github.com/redstone/LegacyFactions/wiki/Commands)
 
 [Permissions](https://github.com/redstone/LegacyFactions/wiki/Permissions)
