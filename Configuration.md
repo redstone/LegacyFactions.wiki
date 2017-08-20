@@ -149,7 +149,13 @@ If true, a broadcast will be sent when a faction description is changed.<br>
 If true, a broadcast will be sent when a faction name tag is changed.<br>
 <br>
 # Damage Modifier
-`damageModifierPercentRelation` - **Damage Modifier For Relation**<br>
+`damageModifierPercentRelationPlayer` - **Damage Modifier For Relation To Player**<br>
+Damage modifier as a percent for each relation. 100 = default. 120 = 20% extra. These will be used in conjuction with wilderness/safezone/warzone damage modifiers<br>
+<br>
+`damageModifierPercentRelationLocationByPlayer` - **Damage Modifier For Relation To Location**<br>
+Damage modifier as a percent for each relation. 100 = default. 120 = 20% extra. These will be used in conjuction with wilderness/safezone/warzone damage modifiers<br>
+<br>
+`damageModifierPercentRelationLocationByMob` - **Damage Modifier For Relation To Location**<br>
 Damage modifier as a percent for each relation. 100 = default. 120 = 20% extra. These will be used in conjuction with wilderness/safezone/warzone damage modifiers<br>
 <br>
 `damageModifierPercentWilderness` - **Damage Modifier For Wilderness**<br>
