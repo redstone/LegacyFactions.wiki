@@ -62,6 +62,9 @@ The deaths recorded by LegacyFactions that the player has.
 **factions_player_title**<br>
 Get the players title.
 
+**factions_player_chattag**<br>
+Get the players chat tag.
+
 ## Location Specific
 **factions_location_relation**<br>
 Get the relation of the faction at the current players location.
@@ -101,6 +104,9 @@ Returns "true" if the relationship is neutral.
 
 **rel_factions_is_member**<br>
 Returns "true" if the relationship is member.
+
+**rel_factions_player_chattag**<br>
+Get the players chat tag with relation colour.
 
 ## Global Counts
 **factions_count_factions**<br>
