@@ -14,7 +14,7 @@ These plugins have been confirmed to support relational placeholders:
 * [DeluxeChat](https://www.spigotmc.org/resources/deluxechat.1277/)
 
 These plugins do not have support relational placeholders:
-* [VentureChat](https://www.spigotmc.org/resources/venturechat.771/)
+* [VentureChat](https://www.spigotmc.org/resources/venturechat.771/) (_and relational override does not work_)
 * [HeroChat 5](https://www.spigotmc.org/resources/herochat.19264/)
 * [HeroChat 6](https://www.spigotmc.org/resources/herochat-minecraft-chat-channels-50-off-for-1-12-release.34305/)
 
