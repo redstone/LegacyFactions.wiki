@@ -19,8 +19,14 @@ The id of the faction the player is in.
 **factions_faction_name**<br>
 The name of the faction the player is in.
 
+**factions_faction_name_blankwild**<br>
+The name of the faction the player is in. Unless the faction is wilderness, in which it will be blank.
+
 **factions_faction_description**<br>
 The description of the faction the player is in.
+
+**factions_faction_description_blankwild**<br>
+The description of the faction the player is in. Unless the faction is wilderness, in which it will be blank.
 
 **factions_faction_admin**<br>
 The admin of the faction the player is in.
