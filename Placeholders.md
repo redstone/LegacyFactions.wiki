@@ -9,6 +9,10 @@ The following plugins are currently supported:
 * [HeroChat](https://www.spigotmc.org/resources/herochat.19264/)
 * [Legendchat](https://www.spigotmc.org/resources/legendchat.6268/)
 
+# Confirmed Relational Placeholder Support
+These chat plugins have been confirmed to support relational placeholders:
+* [DeluxeChat](https://www.spigotmc.org/resources/deluxechat.1277/)
+
 # Current Placeholders
 
 ## Faction Specific 
