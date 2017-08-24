@@ -31,6 +31,7 @@ permissions:
       factions.join.any: true
       factions.join.others: true
       factions.admin.any: true
+      factions.coleader.any: true
       factions.mod.any: true
   factions.kit.halfmod:
     description: Zones, bypassing, kicking, and chatspy
@@ -58,6 +59,7 @@ permissions:
       factions.claim: true
       factions.claim.line: true
       factions.claim.radius: true
+      factions.coleader: true
       factions.deinvite: true
       factions.description: true
       factions.disband: true
@@ -93,6 +95,14 @@ permissions:
       factions.top: true
       factions.togglealliancechat: true
       factions.vault: true
+      factions.fly.ally: false
+      factions.fly.enemy: false
+      factions.fly.member: false
+      factions.fly.neutral: false
+      factions.fly.truce: false
+      factions.fly.wilderness: false
+      factions.fly.safezone: false
+      factions.fly.warzone: false
   factions.admin:
     description: hand over your admin rights
   factions.admin.any:
@@ -111,6 +121,10 @@ permissions:
     description: claim land where you are standing
   factions.claim.radius:
     description: claim land in a large radius
+  factions.coleader:
+    description: give or revoke coleader rights
+  factions.coleader.any:
+    description: give or revoke coleader rights for any player in any faction
   factions.config:
     description: change a conf.json setting
   factions.create:
@@ -248,6 +262,8 @@ permissions:
     description: set a warp for your faction
   factions.warp:
     description: access your faction warps
+  factions.warp.passwords:
+    description: allow creating warps with a password
   factions.modifypower:
     description: modify other player's power
   factions.monitorlogins:
@@ -268,5 +284,8 @@ permissions:
     description: Access faction vault.
   factions.setmaxvault:
     description: Set a faction's max vaults.
-
+  factions.style:
+    description: Change map style options.
+  factions.style.any:
+    description: Change map style options for any faction
 ```
