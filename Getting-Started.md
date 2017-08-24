@@ -34,7 +34,7 @@ Here are some questions to think before we get started, I suggest picking up a p
 
 # Lets get started then..
 
-Once you've thought about that we can move on1
+Once you've thought about that we can move on!
 
 Move to the next part of this guide: [[Getting Started: Part 1]]
 
