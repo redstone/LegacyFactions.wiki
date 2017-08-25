@@ -15,6 +15,8 @@
 - **factions.fly.warzone** (default: false) allow flying in warzone
 
 # Configuration
+**Remember: if you make changes to conf.json - you can reload the configuration by typing `/f reload` - do not use plugman or bukkits `/reload` command!**
+
 - `enabled` (default: false) enable FactionsFly
 - `disableEnderpearlWhileFlying` (default: true) if enabled, it disallows enderpearl teleportation while flying
 - `disableChorusFruitWhileFlying` (default: true) if enabled, it disallows chorus fruit teleportation while flying
