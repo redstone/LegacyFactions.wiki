@@ -5,6 +5,8 @@
 
 
 # Permissions
+If you are an op or apply the wildcard (*) permission this will most likely not work. So if you want to use factions fly everywhere you should give yourself all the permissions.  
+ 
 - **factions.fly.ally** (default: false) allow flying in land where they are in an alliance to
 - **factions.fly.enemy** (default: false) allow flying in land where they are an enemy to
 - **factions.fly.member** (default: false) allow flying in land where they are a member
