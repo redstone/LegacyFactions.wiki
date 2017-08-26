@@ -24,4 +24,4 @@ Use the sidebar on the right to navigate.
 
 عربى؟ اقرا هذا - [Multilingual Script Support](https://github.com/redstone/LegacyFactions/wiki/Multilingual-Script-Support)
 
-ភាសាខ្មែរ? អានរឿងនេះ [Multilingual Script Support](https://github.com/redstone/LegacyFactions/wiki/Multilingual-Script-Support)
+ភាសាខ្មែរ? អានរឿងនេះ  - [Multilingual Script Support](https://github.com/redstone/LegacyFactions/wiki/Multilingual-Script-Support)
