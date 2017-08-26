@@ -1,4 +1,5 @@
-# Multilingual Script Support by @mcmaxcn
+# Multilingual Script Support 
+Translation by: @mcmaxcn
 
 只要是Java Unicode支持的字符,LegacyFaction都可以支持,你可以在这个网站里找到一个完整的值的列表：
 
