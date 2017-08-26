@@ -23,3 +23,5 @@ Use the sidebar on the right to navigate.
 中文？ 读这个 - [Multilingual Script Support](https://github.com/redstone/LegacyFactions/wiki/Multilingual-Script-Support)
 
 عربى؟ اقرا هذا - [Multilingual Script Support](https://github.com/redstone/LegacyFactions/wiki/Multilingual-Script-Support)
+
+ភាសាខ្មែរ? អានរឿងនេះ [Multilingual Script Support](https://github.com/redstone/LegacyFactions/wiki/Multilingual-Script-Support)
