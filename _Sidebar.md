@@ -3,6 +3,7 @@
 
 [Whats the difference?](https://github.com/redstone/LegacyFactions/wiki/Whats-the-difference%3F)
 
+[Multilingual Script Support](https://github.com/redstone/LegacyFactions/wiki/Multilingual-Script-Support)
 
 ---
 
