@@ -234,7 +234,7 @@ Log Player Commands<br>
 <br>
 # Exploits
 `handleExploitObsidianGenerators` - **Obsidian Generators**<br>
-Block Obesidian Generators<br>
+Block Obsdidian Generators<br>
 <br>
 `handleExploitEnderPearlClipping` - **Ender Pearl Clipping**<br>
 Block Ender Pearl Clipping<br>
