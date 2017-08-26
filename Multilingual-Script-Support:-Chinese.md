@@ -1,12 +1,11 @@
 # Multilingual Script Support 
-Translation by: @mcmaxcn
+Translation by: [mcmaxcn](https://github.com/mcmaxcn)
 
 只要是Java Unicode支持的字符,LegacyFaction都可以支持,你可以在这个网站里找到一个完整的值的列表：
 
 https://docs.oracle.com/javase/8/docs/api/java/lang/Character.UnicodeScript.html
 
 打开你的config.json文件,找到enabledScriptSupport这一段.LegacyFactions默认已经添加了一些变量:
-
 
 ```json
   "enabledScriptSupport": {
