@@ -17,3 +17,9 @@ Use the sidebar on the right to navigate.
 ### ⭐️ Like LegacyFactions?
 <p>If you like LegacyFactions please <a target="_blank" 
  href="https://www.spigotmc.org/resources/legacyfactions.40122/reviews">leave a review</a> and let others know! </p>
+
+---
+
+中文？ 读这个 - [Multilingual Script Support](https://github.com/redstone/LegacyFactions/wiki/Multilingual-Script-Support)
+
+عربى؟ اقرا هذا - [Multilingual Script Support](https://github.com/redstone/LegacyFactions/wiki/Multilingual-Script-Support)
