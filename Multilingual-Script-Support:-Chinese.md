@@ -43,13 +43,3 @@ https://docs.oracle.com/javase/8/docs/api/java/lang/Character.UnicodeScript.html
 ```
 /f reload
 ```
-
-有些脚本类型在计数方面不是很好.举个例子:
-
-![](https://i.imgur.com/cq5bHQY.png)
-
-这样的话就要把最小字数限制改成0:
-
-```json
-  "factionTagLengthMin": 0,
-```
