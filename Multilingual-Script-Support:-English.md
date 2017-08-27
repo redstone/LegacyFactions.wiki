@@ -42,14 +42,3 @@ You can now type this command to reload the configuration:
 ```
 /f reload
 ```
-
-
-Some script types do not work well with the character count system enabled. For example:
-
-![](https://i.imgur.com/cq5bHQY.png)
-
-To disable the minimum change change `factionTagLengthMin` to `0`:
-
-```json
-  "factionTagLengthMin": 0,
-```
