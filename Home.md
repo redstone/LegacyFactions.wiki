@@ -20,7 +20,7 @@ Use the sidebar on the right to navigate.
 
 ---
 
-中文？ 读这个 > [Multilingual Script Support](https://github.com/redstone/LegacyFactions/wiki/Multilingual-Script-Support)
+中文？ 读这个 > [Multilingual Script Support](https://github.com/redstone/LegacyFactions/wiki/Multilingual-Script-Support%3A-Chinese)
 
 عربى؟ اقرا هذا > [Multilingual Script Support](https://github.com/redstone/LegacyFactions/wiki/Multilingual-Script-Support)
 
