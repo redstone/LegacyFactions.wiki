@@ -5,7 +5,7 @@ LegacyFactions is a rebuild of the internal code while keeping the same 1.6 expe
 
 # Side By Side Comparison
 
-|        |LegacyFactions by RedstoneOre|FactionsUUID by drtshock|Factions 1.6 by MassiveCraft|
+|        |LegacyFactions by RedstoneOre|FactionsUUID|Factions 1.6 by MassiveCraft|
 |-------|-----------------------------|------------------------|-------------------------|
 |**Maintenance** |Highly Maintained|Barely Maintained| Deprecated. Maintaining Factions 2.0|
 |**Support** |📣 [Discord](https://discord.gg/p3VjnUd)<br>❓ [GitHub Issues](https://github.com/redstone/LegacyFactions/issues)<br>📝 [Wiki](https://github.com/redstone/LegacyFactions/wiki)|No Support 👎 (most issues/PR ignored?)| No Support for 1.6, only 2.0+|
