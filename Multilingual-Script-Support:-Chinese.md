@@ -1,4 +1,8 @@
 # Multilingual Script Support 
+我们已经完成了中文Wiki的翻译，如果你是中国用户，可以在这里查看：[点击这里](http://www.mcbbs.net/thread-725532-1-1.html).
+
+---
+
 Translation by: [mcmaxcn](https://github.com/mcmaxcn)
 
 只要是Java Unicode支持的字符,LegacyFaction都可以支持,你可以在这个网站里找到一个完整的值的列表：
