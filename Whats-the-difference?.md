@@ -14,6 +14,6 @@ LegacyFactions is a rebuild of the internal code while keeping the same 1.6 expe
 |**Compiling**|Using gradle<br>`gradle build`|Using maven. Requires login to ci.drtshock.net.<br>`mvn package `|Manual Java Build|
 |**Help Menu**|JSON Button Menu, Custom Help Menu, or default menu|Custom Help Menu or default menu|Default menu|
 |**Territory Titles**|Yes|No|No, only in Factions 2|
-|**Placeholders**|Yes, using a [maintained standard](https://github.com/redstone/LegacyFactions/wiki/Placeholders)|No Standard, different implementations|None|
+|**Placeholders**|Yes, a [maintained standard](https://github.com/redstone/LegacyFactions/wiki/Placeholders)|No Standard, different implementations|None|
 |**Major Features and Expansions**|[FactionsFly](https://github.com/redstone/LegacyFactions/wiki/Expansion:-FactionsFly)<br>[FactionsChat](https://github.com/redstone/LegacyFactions/wiki/Expansion:-FactionsChat)|Broken Factions Chat<br>|Broken Factions Chat<br>|
 |**Cost**|$0|$15|$0|
