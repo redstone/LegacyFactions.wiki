@@ -5,7 +5,7 @@ Use the sidebar on the right to navigate.
 ---
 
 ### 📚 Are you a developer?
-<p> Check out the <a href="https://github.com/redstone/LegacyFactions/wiki/API">API documentation</a> or [JavaDocs](https://redstone.github.io/legacyfactions/javadoc/).</p>
+<p> Check out the <a href="https://github.com/redstone/LegacyFactions/wiki/API">API documentation</a> or <a href="https://redstone.github.io/legacyfactions/javadoc/">JavaDocs</a>.</p>
 
 ### 📚 Looking for documentation?
 <p> You're in the right place. Start with the items on the right of the page.</p>
