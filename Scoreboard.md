@@ -46,9 +46,27 @@ These variables require relation to at least a player
 | {peaceful}         | true/false if they are peaceful   | false         |
 | permanent          | truce/false if they are permanent. docs state 'no braces needed' but this may change   | false         |
 | {land-value}       | economy value of land             | 250.00        |
-| {create-date}       | date the faction was created     | 3/31/15 07:49AM    |
+| {create-date}      | date the faction was created     | 3/31/15 07:49AM    |
+| {land-refund}      | total refund for all land     |  $1000    |
+| {faction-balance}  | faction balance     |  $21,000    |
+| {allies}  | count of allies     |  4    |
+| {truces}  | count of truces     |  2    |
+| {enemies}  | count of enemies     |  6    |
+| {online}  | count of online members     |  11    |
+| {offline}  | count of offline members     |  9    |
+| {members}  | count of all members     |  20    |
+| {faction-kills}  | tally of kills by faction     |  9001    |
+| {faction-deaths}  | tally of kills by faction     |  2    |
 
-_there are more to be listed here_
+### General Variables
+| Tag                | Description                       | Example Value |
+| ------------------ |:---------------------------------:| -------------:|
+| {max-warps}          | max warps per faction      | 5         |
+| {max-allies}      | max allies per faction               | 25        |
+| {max-truces}      | max truces per faction               | 25        |
+| {max-enemies}      | max enemies per faction               | 25        |
+| {factionless}      | count of factionless players               | 1        |
+| {total-online}      | count of total online players               | 27        |
 
 ## Conflicts
 
