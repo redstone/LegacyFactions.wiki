@@ -58,13 +58,13 @@ The amount of claims the faction has.
 **factions_faction_count_members** (since 1.4.5)<br>
 The amount of members the faction has.
 
-**faction_count_members_coleaders** (since 1.4.5)<br>
+**factions_faction_count_members_coleaders** (since 1.4.5)<br>
 The amount of coleader members the faction has.
 
-**faction_count_members_moderator** (since 1.4.5)<br>
+**factions_faction_count_members_moderator** (since 1.4.5)<br>
 The amount of moderator members the faction has.
 
-**faction_count_members_normal** (since 1.4.5)<br>
+**factions_faction_count_members_normal** (since 1.4.5)<br>
 The amount of normal members the faction has.
 
 
