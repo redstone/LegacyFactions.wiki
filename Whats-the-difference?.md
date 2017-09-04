@@ -16,5 +16,5 @@ LegacyFactions is a rebuild of the internal code while keeping the same 1.6 expe
 |**Territory Titles**|Yes|No|No, only in Factions 2|
 |**Placeholders**|Yes, a [maintained standard](https://github.com/redstone/LegacyFactions/wiki/Placeholders)|No Standard, different implementations|None|
 |**Warps**|Yes, with passwords|Yes, but no passwords|None|
-|**Major Features and Expansions**|[FactionsFly](https://github.com/redstone/LegacyFactions/wiki/Expansion:-FactionsFly)<br>[FactionsChat](https://github.com/redstone/LegacyFactions/wiki/Expansion:-FactionsChat)|Broken Factions Chat<br>|Broken Factions Chat<br>|
+|**Major Features and Expansions**|[FactionsFly](https://github.com/redstone/LegacyFactions/wiki/Expansion:-FactionsFly)<br>[FactionsChat](https://github.com/redstone/LegacyFactions/wiki/Expansion:-FactionsChat)<br>New Dynmap Integration|Broken Factions Chat<br>Broken Dynmap Integration|Broken Factions Chat<br>|
 |**Cost**|$0|$15|$0|
