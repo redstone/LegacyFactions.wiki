@@ -49,11 +49,24 @@ The max power of the faction the player is in.
 **factions_faction_powerboost**<br>
 The powerboost of the faction the player is in.
 
-**factions_faction_claims**<br>
-The amount of claims the faction the player is in has.
-
 **factions_faction_founded**<br>
 The founded date of the faction the player is in.
+
+**factions_faction_count_claims** (since 1.4.5)<br>
+The amount of claims the faction has.
+
+**factions_faction_count_members** (since 1.4.5)<br>
+The amount of members the faction has.
+
+**faction_count_members_coleaders** (since 1.4.5)<br>
+The amount of coleader members the faction has.
+
+**faction_count_members_moderator** (since 1.4.5)<br>
+The amount of moderator members the faction has.
+
+**faction_count_members_normal** (since 1.4.5)<br>
+The amount of normal members the faction has.
+
 
 ## Player Specific
 **factions_player_name**<br>
