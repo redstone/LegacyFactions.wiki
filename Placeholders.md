@@ -18,6 +18,14 @@ These plugins do not have support for relational placeholders:
 * [HeroChat 5](https://www.spigotmc.org/resources/herochat.19264/)
 * [HeroChat 6](https://www.spigotmc.org/resources/herochat-minecraft-chat-channels-50-off-for-1-12-release.34305/)
 
+# Issues?
+
+## rel_ placeholders not working
+The plugin you're trying to use doesn't support PlaceholderAPI relational placeholders - ask the developer to fix this! 
+
+## Not working in Featherboard?
+It has been reported that you need to prefix `placeholderapi_` to placeholders in featherboard. E.g. `{placeholderapi_factions_faction_name}`
+
 # Current Placeholders
 
 ## Faction Specific 
