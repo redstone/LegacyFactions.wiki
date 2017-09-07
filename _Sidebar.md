@@ -23,6 +23,8 @@
 
 [Integrations](https://github.com/redstone/LegacyFactions/wiki/Integrations)
 
+[[Forge, KCauldron, Thermos, etc]]
+
 ---
 
 [API Introduction](https://github.com/redstone/LegacyFactions/wiki/API)
