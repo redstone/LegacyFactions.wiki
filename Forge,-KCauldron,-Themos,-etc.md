@@ -1,4 +1,4 @@
-This plugin works fine with Forge/KCauldron/Themos/Etc. 
+This plugin works fine with Forge/KCauldron/Themos/Etc. Although it is not tested thoroughly I will happily fix any bugs found with it.
 
 ## Thermos Issue: "ClassNotFoundException: Failed to remap class"
 
