@@ -10,6 +10,9 @@ The following plugins are currently supported:
 * [Legendchat](https://www.spigotmc.org/resources/legendchat.6268/)
 * [ChatControl Pro](https://www.spigotmc.org/resources/%E2%99%A3-chatcontrol-pro-massive-update-sale.10258/) (via Placeholder API)
 
+The following plugins do NOT support placeholders:
+* Essentials Chat (just use our inbuilt public chat formatter, its more powerful)
+
 # Relational Placeholder Support
 These plugins have been confirmed to support relational placeholders:
 * [DeluxeChat](https://www.spigotmc.org/resources/deluxechat.1277/)
