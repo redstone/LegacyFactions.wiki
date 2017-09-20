@@ -107,6 +107,9 @@ Get the players title.
 **factions_player_chattag**<br>
 Get the players chat tag.
 
+**factions_player_power**<br>
+Get the players power.
+
 ## Location Specific
 **factions_location_relation**<br>
 Get the relation of the faction at the current players location.
