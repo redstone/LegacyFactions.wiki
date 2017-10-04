@@ -32,3 +32,5 @@
 [API: Factions](https://github.com/redstone/LegacyFactions/wiki/API:-Factions)
 
 [API: FPlayers](https://github.com/redstone/LegacyFactions/wiki/API:-FPlayers)
+
+[API: Board](https://github.com/redstone/LegacyFactions/wiki/API:-Board)
