@@ -21,7 +21,7 @@ These plugins have been confirmed to support relational placeholders:
 These plugins do not have support for relational placeholders:
 * [ChatEx](https://dev.bukkit.org/projects/chatex) (is this plugin active?)
 * [VentureChat](https://www.spigotmc.org/resources/venturechat.771/) (_and relational override does not work_)
-* [HeroChat 5](https://www.spigotmc.org/resources/herochat.19264/)
+* [HeroChat 5](https://www.spigotmc.org/resources/herochat.19264/) (is this plugin active?) 
 * [HeroChat 6](https://www.spigotmc.org/resources/herochat-minecraft-chat-channels-50-off-for-1-12-release.34305/) (I have [requested it and was ignored](https://www.spigotmc.org/threads/herochat-minecraft-chat-channels-50-off-for-1-12-release-paid.207864/page-4#post-2629485), use another plugin)
 * [Legendchat](https://www.spigotmc.org/resources/legendchat.6268/) (I have [requested an API for it](https://github.com/SubZero0/Legendchat/issues/8))
 
