@@ -52,6 +52,8 @@ if (Bukkit.getPluginManager().isPluginEnabled("LegacyFactions")) {
 ### Don't store collections! Always use the methods available. 
 You really shouldn't be storing or modify the results of `FactionColl.all()` - if you need to fetch a Faction later use `FactionColl.get(faction name/id)`
 
+Any Collections/Lists/Sets should be considered a snapshot of the current state. Meaning the moment you fetch it, they are considered outdated. You shouldn't modify them as most of the time they won't make changes to the model.
+
 ### Don't use deprecated methods!
 Deprecated methods will be removed from LegacyFactions at some point (and we are keen to remove them as soon as we can!) so please use new methods. The information is in the JavaDoc. 
 
