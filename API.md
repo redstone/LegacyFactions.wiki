@@ -20,7 +20,7 @@ Make sure you depend or softdepend on LegacyFactions.
 ## Entity Classes
 * [Factions](https://github.com/redstone/LegacyFactions/wiki/API:-Factions)
 * [FPlayers](https://github.com/redstone/LegacyFactions/wiki/API:-FPlayers)
-* Board (docs coming soon)
+* [Board](https://github.com/redstone/LegacyFactions/wiki/API:-Board)
 
 ## Events (docs coming soon)
 * EventFactionsChange
