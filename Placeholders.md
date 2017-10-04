@@ -19,6 +19,7 @@ These plugins have been confirmed to support relational placeholders:
 * [ChatControl Pro](https://www.spigotmc.org/resources/%E2%99%A3-chatcontrol-pro-massive-update-sale.10258/)
 
 These plugins do not have support for relational placeholders:
+* [ChatEx](https://dev.bukkit.org/projects/chatex) (is this plugin active?)
 * [VentureChat](https://www.spigotmc.org/resources/venturechat.771/) (_and relational override does not work_)
 * [HeroChat 5](https://www.spigotmc.org/resources/herochat.19264/)
 * [HeroChat 6](https://www.spigotmc.org/resources/herochat-minecraft-chat-channels-50-off-for-1-12-release.34305/) (I have [requested it and was ignored](https://www.spigotmc.org/threads/herochat-minecraft-chat-channels-50-off-for-1-12-release-paid.207864/page-4#post-2629485), use another plugin)
