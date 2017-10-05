@@ -1,18 +1,18 @@
-As of LegacyFactions v1.2.0 all placeholders are handle through our own system. This means all placeholders are the same across every placeholder plugin.
+As of LegacyFactions v1.2.0 all placeholders are handle through our own system. This means all placeholders are the same across every placeholder plugin! Also - we can easily add more placeholders as they are requested! 
 
 The following placeholder plugins are currently supported:
 
-| Name | Relational? |
-| -----| ----------- |
-|[PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) | Yes | 
-|[MVdWPlaceholderAPI](https://www.spigotmc.org/resources/mvdwplaceholderapi.11182/) | No | 
+| Name | Relational? | Bracket Example  |
+| -----| ----------- | ---------------- | 
+|[PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) | Yes | %factions_faction_name%  |
+|[MVdWPlaceholderAPI](https://www.spigotmc.org/resources/mvdwplaceholderapi.11182/) | No | {factions_faction_name} |
 
 The following plugins support LegacyFactions placeholders:
 
 | Name | Relational? | Placeholder Plugin? |
 | -----| ----------- | ------- |
 |[DeluxeChat](https://www.spigotmc.org/resources/deluxechat.1277/) | Yes | PlaceholderAPI  |
-|[ChatControl Pro](https://www.spigotmc.org/resources/%E2%99%A3-chatcontrol-pro-massive-update-sale.10258/)) | Yes | PlaceholderAPI  |
+|[ChatControl Pro](https://www.spigotmc.org/resources/%E2%99%A3-chatcontrol-pro-massive-update-sale.10258/) | Yes | PlaceholderAPI  |
 |[VentureChat](https://www.spigotmc.org/resources/venturechat.771/) | No | PlaceholderAPI  |
 |[HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays) | No (only location placeholders) |  No |
 | [ChatEx](https://dev.bukkit.org/projects/chatex) | No  | No | 
@@ -26,9 +26,12 @@ The following plugins **do not** support LegacyFactions placeholders, although w
 # Relational Placeholder Support
 Just because PlaceholderAPI supports relational placeholders, it doesn't mean the plugin you are using supports it.
 
-> The plugin developer needs to pass two players to the set method if PlaceholderAPI. This information is outlined in the 2.8 update post:
+> The plugin developer needs to pass two players to the set method in PlaceholderAPI. This information is outlined in the 2.8 update post:
 > https://www.spigotmc.org/resources/placeholderapi.6245/update?update=167267
+> 
 > If they don't use placeholder API they need to create an event or method available that allows for this.
+
+Please [link developers to here](https://github.com/redstone/LegacyFactions/wiki/Placeholders#relational-placeholder-support) if their plugin does not support _relational_ placeholders.
 
 # Issues?
 
