@@ -15,7 +15,7 @@ The following plugins support LegacyFactions placeholders:
 |[ChatControl Pro](https://www.spigotmc.org/resources/%E2%99%A3-chatcontrol-pro-massive-update-sale.10258/) | Yes | PlaceholderAPI  |
 |[VentureChat](https://www.spigotmc.org/resources/venturechat.771/) | No | PlaceholderAPI  |
 |[HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays) | No (only location placeholders) |  No |
-| [ChatEx](https://dev.bukkit.org/projects/chatex) | No  | No | 
+| [ChatEx](https://dev.bukkit.org/projects/chatex) | No (but requested)  | No | 
 | [HeroChat 5](https://www.spigotmc.org/resources/herochat.19264/) | No  | PlaceholderAPI | 
 | [HeroChat 6](https://www.spigotmc.org/resources/herochat-minecraft-chat-channels-50-off-for-1-12-release.34305/) | No ([requested it and was ignored](https://www.spigotmc.org/threads/herochat-minecraft-chat-channels-50-off-for-1-12-release-paid.207864/page-4#post-2629485))  | PlaceholderAPI | 
 | [Legendchat](https://www.spigotmc.org/resources/legendchat.6268/) | No (but requested)  | No | 
