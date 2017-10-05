@@ -11,14 +11,14 @@ The following plugins support LegacyFactions placeholders:
 
 | Name | Premium? | Relational? | Placeholder Plugin? |
 | -----| --------- | ----------- | ------- |
-|**[UChat](https://www.spigotmc.org/resources/uchat.23767/)** | **$0** | **[Yes](https://github.com/FabioZumbi12/UltimateChat/issues/42)** | PlaceholderAPI  |
+|**[UChat](https://www.spigotmc.org/resources/uchat.23767/)** | **-** | **[Yes](https://github.com/FabioZumbi12/UltimateChat/issues/42)** | PlaceholderAPI  |
 |[DeluxeChat](https://www.spigotmc.org/resources/deluxechat.1277/) | $$$ | **Yes** | PlaceholderAPI  |
 |[ChatControl Pro](https://www.spigotmc.org/resources/%E2%99%A3-chatcontrol-pro-massive-update-sale.10258/) | $$$ | **Yes** | PlaceholderAPI  |
-|[ChatFormat](https://www.spigotmc.org/resources/chat-format-placeholderapi-support.11780/) | **$0** | No | PlaceholderAPI  |
-|[VentureChat](https://www.spigotmc.org/resources/venturechat.771/) | **$0** | No | PlaceholderAPI  |
-|[HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays) | **$0** | No (only location placeholders) |  No |
-| [ChatEx](https://dev.bukkit.org/projects/chatex) | **$0** | No (but requested)  | No | 
-| [HeroChat 5](https://www.spigotmc.org/resources/herochat.19264/) | **$0** | No  | PlaceholderAPI | 
+|[ChatFormat](https://www.spigotmc.org/resources/chat-format-placeholderapi-support.11780/) | **-** | No | PlaceholderAPI  |
+|[VentureChat](https://www.spigotmc.org/resources/venturechat.771/) | **-** | No | PlaceholderAPI  |
+|[HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays) | **-** | No (only location placeholders) |  No |
+| [ChatEx](https://dev.bukkit.org/projects/chatex) | **-** | No (but requested)  | No | 
+| [HeroChat 5](https://www.spigotmc.org/resources/herochat.19264/) | **-** | No  | PlaceholderAPI | 
 | [HeroChat 6](https://www.spigotmc.org/resources/herochat-minecraft-chat-channels-50-off-for-1-12-release.34305/) | $$$ | No ([requested it and was ignored](https://www.spigotmc.org/threads/herochat-minecraft-chat-channels-50-off-for-1-12-release-paid.207864/page-4#post-2629485))   | PlaceholderAPI | 
 | [Legendchat](https://www.spigotmc.org/resources/legendchat.6268/) | **No** | No (but requested)  | No | 
 
