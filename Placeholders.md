@@ -9,7 +9,7 @@ The following placeholder plugins are currently supported:
 
 The following plugins support LegacyFactions placeholders:
 
-| Name | Premium ? | Relational? | Placeholder Plugin? |
+| Name | Premium? | Relational? | Placeholder Plugin? |
 | -----| --------- | ----------- | ------- |
 |[DeluxeChat](https://www.spigotmc.org/resources/deluxechat.1277/) | $ | Yes | PlaceholderAPI  |
 |[ChatControl Pro](https://www.spigotmc.org/resources/%E2%99%A3-chatcontrol-pro-massive-update-sale.10258/) | $ | Yes | PlaceholderAPI  |
