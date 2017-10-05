@@ -5,6 +5,8 @@
 
 [Multilingual Script Support](https://github.com/redstone/LegacyFactions/wiki/Multilingual-Script-Support)
 
+[FAQ](https://github.com/redstone/LegacyFactions/wiki/FAQ)
+
 ---
 
 [Configuration](https://github.com/redstone/LegacyFactions/wiki/Configuration)
