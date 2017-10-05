@@ -11,7 +11,7 @@ The following plugins support LegacyFactions placeholders:
 
 | Name | Premium? | Relational? | Placeholder Plugin? |
 | -----| --------- | ----------- | ------- |
-|[UChat](https://www.spigotmc.org/resources/uchat.23767/) | **free** | **[Yes](https://github.com/FabioZumbi12/UltimateChat/issues/42)** | PlaceholderAPI  |
+|**[UChat](https://www.spigotmc.org/resources/uchat.23767/)** | **free** | **[Yes](https://github.com/FabioZumbi12/UltimateChat/issues/42)** | PlaceholderAPI  |
 |[DeluxeChat](https://www.spigotmc.org/resources/deluxechat.1277/) | $ | **Yes** | PlaceholderAPI  |
 |[ChatControl Pro](https://www.spigotmc.org/resources/%E2%99%A3-chatcontrol-pro-massive-update-sale.10258/) | $ | **Yes** | PlaceholderAPI  |
 |[ChatFormat](https://www.spigotmc.org/resources/chat-format-placeholderapi-support.11780/) | **free** | No | PlaceholderAPI  |
