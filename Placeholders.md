@@ -21,7 +21,7 @@ The following plugins support LegacyFactions placeholders:
 | [Legendchat](https://www.spigotmc.org/resources/legendchat.6268/) | No (but requested)  | No | 
 
 The following plugins **do not** support LegacyFactions placeholders, although we have asked for it:
-* Essentials Chat (just use our inbuilt public chat formatter, its more powerful)
+* Essentials Chat - [they refuse to add support](https://github.com/drtshock/Essentials/issues/434) (just use our inbuilt public chat formatter, its more powerful)
 
 # Relational Placeholder Support
 Just because PlaceholderAPI supports relational placeholders, it doesn't mean the plugin you are using supports it.
