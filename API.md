@@ -6,7 +6,7 @@ These docs are still "under construction" but is done on a best effort basis. If
 Use Gradle or Maven? [Read this article](https://github.com/redstone/LegacyFactions/wiki/API:-Build-Tools).
 
 ## Detecting LegacyFactions
-Unlike other forks, the name and package has been changed. So you can detect LegacyFactions like so:
+Unlike other forks, the plugin name and package has been changed. So you can detect LegacyFactions like so:
 
 ```java
 if (Bukkit.getPluginManager().isPluginEnabled("LegacyFactions")) {
@@ -42,9 +42,10 @@ When developing there are a few things you should try to do to avoid breaking Le
 The docs are here so we don't have to answer the same questions repeatedly. 
 
 ### Ensure LegacyFactions is enabled before you hook into it!
-Using the above example, you should ensure LegacyFactions is enabled before you hook into it:
+Using the previous example, you should ensure LegacyFactions is enabled before you hook into it:
 ```java
 if (Bukkit.getPluginManager().isPluginEnabled("LegacyFactions")) {
+    this.legacyFactionsEnabled = true;
     LegacyFactionsFeatures.get().enable();
 }
 ```
