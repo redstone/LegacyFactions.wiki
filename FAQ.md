@@ -10,7 +10,7 @@ If you ignore these answer, you might be ignored! So please take the time to rea
 
 There is a common misunderstanding that you have to restart the server to reload the configuration! You do not.
 
-If you make a change to the config file while the server is running - simply execute `/f reload` - this command will read the configuration file and update LegacyFactions for you! 
+If you make a change to the config file while the server is running - simply execute the `/f reload` command - this command will read the configuration file and update LegacyFactions for you! 
 
 When you stop the server - all files in memory are saved to the disk, such as:
 * all player information
