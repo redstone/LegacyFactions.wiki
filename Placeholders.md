@@ -14,6 +14,12 @@ The following plugins do NOT support placeholders:
 * Essentials Chat (just use our inbuilt public chat formatter, its more powerful)
 
 # Relational Placeholder Support
+Just because PlaceholderAPI supports relational placeholders, it doesn't mean the plugin you are using supports it.
+
+> The plugin developer needs to pass two players to the set method if PlaceholderAPI. This information is outlined in the 2.8 update post:
+> https://www.spigotmc.org/resources/placeholderapi.6245/update?update=167267
+> If they don't use placeholder API they need to create an event or method available that allows for this.
+
 These plugins have been confirmed to support relational placeholders:
 * [DeluxeChat](https://www.spigotmc.org/resources/deluxechat.1277/)
 * [ChatControl Pro](https://www.spigotmc.org/resources/%E2%99%A3-chatcontrol-pro-massive-update-sale.10258/)
