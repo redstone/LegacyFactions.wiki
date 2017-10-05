@@ -2,7 +2,7 @@ These questions are frequently asked! If you ask a question, you may be linked t
 
 If you ignore these answer, you might be ignored! So please take the time to read these. 
 
-* My config isn't saving! 
+* [My config isn't saving!](#my-config-isnt-saving)
 * NoSuchFileException
 * I don't want coleaders
 
