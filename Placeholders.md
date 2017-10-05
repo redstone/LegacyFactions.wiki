@@ -1,16 +1,26 @@
 As of LegacyFactions v1.2.0 all placeholders are handle through our own system. This means all placeholders are the same across every placeholder plugin.
 
-The following plugins are currently supported:
-* [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)
-* [MVdWPlaceholderAPI](https://www.spigotmc.org/resources/mvdwplaceholderapi.11182/)
-* [VentureChat](https://www.spigotmc.org/resources/venturechat.771/) (via PlaceholderAPI)
-* [HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays) (only non-player specific placeholders)
-* [ChatEx](https://dev.bukkit.org/projects/chatex)
-* [HeroChat](https://www.spigotmc.org/resources/herochat.19264/)
-* [Legendchat](https://www.spigotmc.org/resources/legendchat.6268/)
-* [ChatControl Pro](https://www.spigotmc.org/resources/%E2%99%A3-chatcontrol-pro-massive-update-sale.10258/) (via Placeholder API)
+The following placeholder plugins are currently supported:
 
-The following plugins do NOT support placeholders:
+| Name | Relational? |
+| -----| ----------- |
+|[PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) | Yes | 
+|[MVdWPlaceholderAPI](https://www.spigotmc.org/resources/mvdwplaceholderapi.11182/) | No | 
+
+The following plugins support LegacyFactions placeholders:
+
+| Name | Relational? | Placeholder Plugin? |
+| -----| ----------- | ------- |
+|[DeluxeChat](https://www.spigotmc.org/resources/deluxechat.1277/) | Yes | PlaceholderAPI  |
+|[ChatControl Pro](https://www.spigotmc.org/resources/%E2%99%A3-chatcontrol-pro-massive-update-sale.10258/)) | Yes | PlaceholderAPI  |
+|[VentureChat](https://www.spigotmc.org/resources/venturechat.771/) | No | PlaceholderAPI  |
+|[HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays) | No (only location placeholders) |  No |
+| [ChatEx](https://dev.bukkit.org/projects/chatex) | No  | No | 
+| [HeroChat 5](https://www.spigotmc.org/resources/herochat.19264/) | No  | PlaceholderAPI | 
+| [HeroChat 6](https://www.spigotmc.org/resources/herochat-minecraft-chat-channels-50-off-for-1-12-release.34305/) | No ([requested it and was ignored](https://www.spigotmc.org/threads/herochat-minecraft-chat-channels-50-off-for-1-12-release-paid.207864/page-4#post-2629485))  | PlaceholderAPI | 
+| [Legendchat](https://www.spigotmc.org/resources/legendchat.6268/) | No (but requested)  | No | 
+
+The following plugins **do not** support LegacyFactions placeholders, although we have asked for it:
 * Essentials Chat (just use our inbuilt public chat formatter, its more powerful)
 
 # Relational Placeholder Support
@@ -19,17 +29,6 @@ Just because PlaceholderAPI supports relational placeholders, it doesn't mean th
 > The plugin developer needs to pass two players to the set method if PlaceholderAPI. This information is outlined in the 2.8 update post:
 > https://www.spigotmc.org/resources/placeholderapi.6245/update?update=167267
 > If they don't use placeholder API they need to create an event or method available that allows for this.
-
-These plugins have been confirmed to support relational placeholders:
-* [DeluxeChat](https://www.spigotmc.org/resources/deluxechat.1277/)
-* [ChatControl Pro](https://www.spigotmc.org/resources/%E2%99%A3-chatcontrol-pro-massive-update-sale.10258/)
-
-These plugins do not have support for relational placeholders:
-* [ChatEx](https://dev.bukkit.org/projects/chatex) (is this plugin active?)
-* [VentureChat](https://www.spigotmc.org/resources/venturechat.771/) (_and relational override does not work_)
-* [HeroChat 5](https://www.spigotmc.org/resources/herochat.19264/) (is this plugin active?) 
-* [HeroChat 6](https://www.spigotmc.org/resources/herochat-minecraft-chat-channels-50-off-for-1-12-release.34305/) (I have [requested it and was ignored](https://www.spigotmc.org/threads/herochat-minecraft-chat-channels-50-off-for-1-12-release-paid.207864/page-4#post-2629485), use another plugin)
-* [Legendchat](https://www.spigotmc.org/resources/legendchat.6268/) (I have [requested an API for it](https://github.com/SubZero0/Legendchat/issues/8))
 
 # Issues?
 
