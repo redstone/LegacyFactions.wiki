@@ -9,18 +9,18 @@ The following placeholder plugins are currently supported:
 
 The following plugins support LegacyFactions placeholders:
 
-| Name | Relational? | Placeholder Plugin? |
-| -----| ----------- | ------- |
-|[DeluxeChat](https://www.spigotmc.org/resources/deluxechat.1277/) | Yes | PlaceholderAPI  |
-|[ChatControl Pro](https://www.spigotmc.org/resources/%E2%99%A3-chatcontrol-pro-massive-update-sale.10258/) | Yes | PlaceholderAPI  |
-|[ChatFormat](https://www.spigotmc.org/resources/chat-format-placeholderapi-support.11780/) | No | PlaceholderAPI  |
-|[UChat](https://www.spigotmc.org/resources/uchat.23767/) | No ([but requested](https://github.com/FabioZumbi12/UltimateChat/issues/42)) | PlaceholderAPI  |
-|[VentureChat](https://www.spigotmc.org/resources/venturechat.771/) | No | PlaceholderAPI  |
-|[HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays) | No (only location placeholders) |  No |
-| [ChatEx](https://dev.bukkit.org/projects/chatex) | No (but requested)  | No | 
-| [HeroChat 5](https://www.spigotmc.org/resources/herochat.19264/) | No  | PlaceholderAPI | 
-| [HeroChat 6](https://www.spigotmc.org/resources/herochat-minecraft-chat-channels-50-off-for-1-12-release.34305/) | No ([requested it and was ignored](https://www.spigotmc.org/threads/herochat-minecraft-chat-channels-50-off-for-1-12-release-paid.207864/page-4#post-2629485))  | PlaceholderAPI | 
-| [Legendchat](https://www.spigotmc.org/resources/legendchat.6268/) | No (but requested)  | No | 
+| Name | Premium ? | Relational? | Placeholder Plugin? |
+| -----| --------- | ----------- | ------- |
+|[DeluxeChat](https://www.spigotmc.org/resources/deluxechat.1277/) | $ | Yes | PlaceholderAPI  |
+|[ChatControl Pro](https://www.spigotmc.org/resources/%E2%99%A3-chatcontrol-pro-massive-update-sale.10258/) | $ | Yes | PlaceholderAPI  |
+|[ChatFormat](https://www.spigotmc.org/resources/chat-format-placeholderapi-support.11780/) | free | No | PlaceholderAPI  |
+|[UChat](https://www.spigotmc.org/resources/uchat.23767/) | free | No ([but requested](https://github.com/FabioZumbi12/UltimateChat/issues/42)) | free | PlaceholderAPI  |
+|[VentureChat](https://www.spigotmc.org/resources/venturechat.771/) | free | No | PlaceholderAPI  |
+|[HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays) | free | No (only location placeholders) |  No |
+| [ChatEx](https://dev.bukkit.org/projects/chatex) | free | No (but requested)  | No | 
+| [HeroChat 5](https://www.spigotmc.org/resources/herochat.19264/) | free | No  | PlaceholderAPI | 
+| [HeroChat 6](https://www.spigotmc.org/resources/herochat-minecraft-chat-channels-50-off-for-1-12-release.34305/) | $ | No ([requested it and was ignored](https://www.spigotmc.org/threads/herochat-minecraft-chat-channels-50-off-for-1-12-release-paid.207864/page-4#post-2629485))   | PlaceholderAPI | 
+| [Legendchat](https://www.spigotmc.org/resources/legendchat.6268/) | free | No (but requested)  | No | 
 
 The following plugins **do not** support LegacyFactions placeholders, although we have asked for it:
 * Essentials Chat - [they refuse to add support](https://github.com/drtshock/Essentials/issues/434) (just use our inbuilt public chat formatter, its more powerful)
