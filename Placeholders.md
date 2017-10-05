@@ -36,7 +36,7 @@ Just because PlaceholderAPI supports relational placeholders, it doesn't mean th
 The plugin you're trying to use doesn't support PlaceholderAPI relational placeholders - ask the developer to fix this! 
 
 ## Not working in Featherboard?
-It has been reported that you need to prefix `placeholderapi_` to placeholders in featherboard. E.g. `{placeholderapi_factions_faction_name}`
+It has been reported that you need to prefix `placeholderapi_` to placeholders in featherboard. E.g. `placeholderapi_factions_faction_name`
 
 # Current Placeholders
 
