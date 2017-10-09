@@ -2,7 +2,7 @@ The LegacyFactions API is always undergoing improvements. Hopefully this documen
 
 These docs are still "under construction" but is done on a best effort basis. If you need help feel free to open an issue ticket asking for help.
 
-## Build Tools
+## Build Tools (Gradle, or Maven?)
 Use Gradle or Maven? [Read this article](https://github.com/redstone/LegacyFactions/wiki/API:-Build-Tools).
 
 ## Detecting LegacyFactions
