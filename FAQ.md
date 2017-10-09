@@ -32,3 +32,7 @@ If you want to, you can also change the prefixes in the configuration file from 
 * `playerPrefixAdmin`
 * `playerPrefixColeader`
 * `playerPrefixMod` 
+
+## What version of Java do I need?
+
+You need to use Java 8. 
