@@ -31,6 +31,9 @@
 
 [Integrations](https://github.com/redstone/LegacyFactions/wiki/Integrations)
 
+[Integration: PlayerVaults](https://github.com/redstone/LegacyFactions/wiki/Integration:-PlayerVaults)
+[Integration: WorldGuard](https://github.com/redstone/LegacyFactions/wiki/Integration:-WorldGuard)
+
 [[Forge, KCauldron, Thermos, etc]]
 
 ---
