@@ -5,6 +5,7 @@ If you ignore these answer, you might be ignored! So please take the time to rea
 * [My config isn't saving!](#my-config-isnt-saving)
 * [NoSuchFileException](#nosuchfileexception)
 * [I don't want coleaders](#i-dont-want-coleaders)
+* [What version of Java do I need?](#what-version-of-java-do-i-need)
 
 ## My config isn't saving! 
 
