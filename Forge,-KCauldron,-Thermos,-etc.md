@@ -17,7 +17,8 @@ The SpecialSource library included with Thermos uses ASM4.
 Updating it to the latest version will fix the issue.
 
 Try this:
-* Navigate to `libraries\net\md-5\SpecialSource\1.7-SNAPSHOT` folder
+* Navigate to the `libraries` or `bin` folder (depends on your installation)
+* Navigate to `net\md-5\SpecialSource\1.7-SNAPSHOT` folder
 * Delete the `SpecialSource-1.7-SNAPSHOT.jar` jar file
 * Download [SpecialSource v1.7.4](http://central.maven.org/maven2/net/md-5/SpecialSource/1.7.4/SpecialSource-1.7.4.jar)
 * Copy the jar file to the `libraries\net\md-5\SpecialSource\1.7-SNAPSHOT` folder
