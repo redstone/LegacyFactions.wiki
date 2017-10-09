@@ -8,10 +8,10 @@ If you haven't already seen the introduction page you can return to it by [[clic
 There are files you should be aware of!
 
 * `LegacyFactions/database/` - this is a no-touch zone! The database is held here. To avoid corruption, do not modify these files. 
-* `LegacyFactions/commandAliases.json` - to modify how the commands are present to the player, you can change their aliases here.
-* `LegacyFactions/conf.json` - this is the main configuration file. You can change how your plugin operates in here. If you make a change to it, type `/f reload` after!
-* `LegacyFactions/tags.json` - this is the tags file. You can change the colours of tags used in messages here. (e.g. `<b>` is set to `<rose>` (red) and `<i>` is set to `<yellow>` (gold)
-* `LegacyFactions/lang.yml` - this is the language file. You can modify strings used in LegacyFactions here.
+* `LegacyFactions/commandAliases.js` - to modify how the commands are present to the player, you can change their aliases here.
+* `LegacyFactions/config.js` - this is the main configuration file. You can change how your plugin operates in here. If you make a change to it, type `/f reload` after!
+* `LegacyFactions/tags.js` - this is the tags file. You can change the colours of tags used in messages here. (e.g. `<b>` is set to `<rose>` (red) and `<i>` is set to `<yellow>` (gold)
+* `LegacyFactions/locale.yml` - this is the language file. You can modify strings used in LegacyFactions here.
 
 When modifying a JSON file it is best to make sure that it is a valid JSON format by putting it through a JSON validator - www.jsonlint.com is a great free service for this. If it is wrong, the line number and column number will be put into the server console. Although our JSON interpreter is set to lenient it will not be able to get around all errors. 
 
