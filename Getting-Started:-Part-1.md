@@ -17,7 +17,7 @@ When modifying a JSON file it is best to make sure that it is a valid JSON forma
 
 # Part 1: Lets talk commands.
 
-LegacyFactions comes with a lot of commands. Players can view these commands (if you let them - you should!) at any time by typing `/f help` 
+LegacyFactions comes with a lot of commands. Players can view these commands (if you let them - you should - but you could deny this with the help command permission!) at any time by typing `/f help` 
 
 ## The Help Menu
 
