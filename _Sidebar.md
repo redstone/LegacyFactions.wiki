@@ -21,7 +21,7 @@
 
 ---
 
-[Expansions](https://github.com/redstone/LegacyFactions/wiki/Expansions)
+[**Expansions**](https://github.com/redstone/LegacyFactions/wiki/Expansions)
 
 [Expansion: FactionsFly](https://github.com/redstone/LegacyFactions/wiki/Expansion:-FactionsFly)
 
