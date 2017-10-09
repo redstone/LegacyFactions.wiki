@@ -29,11 +29,11 @@ The `[<]` and `[>]` icons are buttons that can be used to switch between pages. 
 
 This menu is automatically generated based on the players permissions. So they only see the commands they are allowed to use! 
 
-Some servers may not want this - and thats ok! You can switch to the older 1.6 style help menu by switching `useOldHelp` in your `conf.json` file to `true`.
+Some servers may not want this - and thats ok! You can switch to the older 1.6 style help menu by switching `useOldHelp` in your `config.js` file to `true`.
 
 But maybe some servers want to write their own help, or simply change it to link users to their wiki! 
 
-You can do this too. Change `useCustomHelp` to `true`. You can the modify the values under `helpPages` in the `conf.json` file to however you want - add and remove as many pages as you want! Just use the following format:
+You can do this too. Change `useCustomHelp` to `true`. You can the modify the values under `helpPages` in the `config.js` file to however you want - add and remove as many pages as you want! Just use the following format:
 
 ```json
   "helpPages": {
