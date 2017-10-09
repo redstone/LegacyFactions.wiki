@@ -21,7 +21,7 @@ LegacyFactions comes with a lot of commands. Players can view these commands (if
 
 ## The Help Menu
 
-By default we enable a nice looking help menu! This is call the JSON Help Menu because it makes use of Minecrafts JSON menu to create buttons.
+By default we enable a nice looking help menu! This is call the JSON Help Menu because it makes use of Minecrafts JSON format to create buttons. 
 
 ![](https://i.imgur.com/6lb9YI3.png)
 
