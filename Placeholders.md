@@ -12,14 +12,14 @@ The following plugins support LegacyFactions placeholders:
 | Name | Premium? | Relational? | Placeholder Plugin? |
 | -----| --------- | ----------- | ------- |
 |**[UChat](https://www.spigotmc.org/resources/uchat.23767/)** | **No** | **[Yes](https://github.com/FabioZumbi12/UltimateChat/issues/42)** | PlaceholderAPI  |
-|[DeluxeChat](https://www.spigotmc.org/resources/deluxechat.1277/) | Yes| **Yes** | PlaceholderAPI  |
-|[ChatControl Pro](https://www.spigotmc.org/resources/%E2%99%A3-chatcontrol-pro-massive-update-sale.10258/) | Yes | **Yes** | PlaceholderAPI  |
+|[DeluxeChat](https://www.spigotmc.org/resources/deluxechat.1277/) | 7.50 USD | **Yes** | PlaceholderAPI  |
+|[ChatControl Pro](https://www.spigotmc.org/resources/%E2%99%A3-chatcontrol-pro-massive-update-sale.10258/) | 7.47 EUR | **Yes** | PlaceholderAPI  |
 |[ChatFormat](https://www.spigotmc.org/resources/chat-format-placeholderapi-support.11780/) | **No** | No | PlaceholderAPI  |
 |[VentureChat](https://www.spigotmc.org/resources/venturechat.771/) | **No** | No | PlaceholderAPI  |
 |[HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays) | **No** | No |  No |
 | [ChatEx](https://dev.bukkit.org/projects/chatex) | **No** | No (but requested)  | No | 
 | [HeroChat 5](https://www.spigotmc.org/resources/herochat.19264/) | **No** | No  | PlaceholderAPI | 
-| [HeroChat 6](https://www.spigotmc.org/resources/herochat-minecraft-chat-channels-50-off-for-1-12-release.34305/) | Yes | No ([requested](https://www.spigotmc.org/threads/herochat-minecraft-chat-channels-50-off-for-1-12-release-paid.207864/page-4#post-2629485))   | PlaceholderAPI | 
+| [HeroChat 6](https://www.spigotmc.org/resources/herochat-minecraft-chat-channels-50-off-for-1-12-release.34305/) | 4.98 USD | No ([requested](https://www.spigotmc.org/threads/herochat-minecraft-chat-channels-50-off-for-1-12-release-paid.207864/page-4#post-2629485))   | PlaceholderAPI | 
 | [Legendchat](https://www.spigotmc.org/resources/legendchat.6268/) | **No** | No (but requested)  | No | 
 
 The following plugins **do not** support LegacyFactions placeholders, although we have asked for it:
