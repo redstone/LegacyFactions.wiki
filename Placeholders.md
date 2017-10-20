@@ -64,6 +64,15 @@ The description of the faction the player is in.
 **factions_faction_description_blankwild**<br>
 The description of the faction the player is in. Unless the faction is wilderness, in which it will be blank.
 
+**factions_faction_home_x** (since 1.5.0)<br>
+Home X Location
+
+**factions_faction_home_y** (since 1.5.0)<br>
+Home Y Location
+
+**factions_faction_home_z** (since 1.5.0)<br>
+Home Z Location
+
 **factions_faction_admin**<br>
 The admin of the faction the player is in.
 
@@ -140,7 +149,7 @@ Get the description of the faction at the current players location.
 Get the founded date of the faction at the current players location.
 
 ## Relation
-Relational placeholders are only supported in Placeholder API 2.8.
+Relational placeholders are only supported in Placeholder API 2.8 by plugins which implement the new method.
 
 **rel_factions_relation**<br>
 The relationship to the player (returns nice name).
